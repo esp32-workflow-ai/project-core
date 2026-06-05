@@ -1,0 +1,6 @@
+# 忽略子模块的 .git 目录不被顶层追踪
+ruoyi-vue-pro/
+frontend/node_modules/
+esp32/build/
+esp32/sdkconfig
+*.log
