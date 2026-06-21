@@ -148,7 +148,7 @@ idf.py -p /dev/ttyUSB0 flash monitor
 | C | GPIO 46 |
 | D | GPIO 15 |
 
-### DHT11/20 温湿度传感器（暂未接线）
+### DHT11/20 温湿度传感器
 
 DATA / S / OUT	GPIO 16
 
